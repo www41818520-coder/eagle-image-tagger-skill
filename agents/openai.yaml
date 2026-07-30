@@ -1,0 +1,4 @@
+interface:
+  display_name: "Eagle 图片打标签 Skill"
+  short_description: "使用本地视觉模型批量分析图片并安全写入 Eagle 标签"
+  default_prompt: "Use $eagle-image-tagger to analyze an Eagle folder with a local vision model and add searchable tags safely."
